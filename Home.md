@@ -1,7 +1,8 @@
 Welcome to the Hello-world wiki!
-It’s a quieter week ahead.
 
 For the Dollar:
+
+It’s a quieter week ahead.
 February inflation figures are due out on Wednesday and Friday along with consumer sentiment figures on Friday.
 
 JOLT’s job openings and weekly jobless claims figures will also draw attention on Thursday, however.
